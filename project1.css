@@ -1,0 +1,996 @@
+
+body{
+    background-image: url(lcbg1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+   
+.nav{
+    z-index: 9;
+    padding-left:30px;
+    padding-right:30px;
+    display:flex;
+    box-shadow:0px 3px 65px 0px rgba(0,0,0,0.15);
+}
+.nav_top{
+    position:fixed;
+    top:0;
+    right:0;
+    left:0;
+}
+.logo{
+    float:left;
+    width:60%;
+}
+.logo img{
+    padding:10px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+
+}
+.nav_side{
+    float:right;
+    margin: 30px;
+    width:40%;
+
+    
+}
+.nav_side a{
+    text-decoration: none;
+    margin-top:20px;
+    margin-right:20px;
+    padding-top:20px;
+    color:#f1e9f5 ;
+    font-family:Avro, serif;
+    font-size:16px;
+}
+.nav_side a:hover{
+    color:orange;
+    text-decoration: underline;
+    transition: all 0.5s ease;
+}
+
+.main .main_content{
+    padding-top: 15%;
+    margin-left: 10%;
+    margin-right: 10%;
+
+}
+.main .main_content h1{
+    color: black;
+    font-size: 100px;
+    -webkit-text-stroke: 0.25px #D4AF37;
+	-webkit-text-fill-color: black;
+    font-weight: bold;
+    text-align: center;
+    line-height: 75px;
+}
+.main .main_content h2{
+    color:#f1e9f5;
+    font-size: 40px;
+    font-family:Charm , serif;
+    text-align: center;
+    line-height: 25px;
+}
+
+
+
+.main .main_content h2 span{
+    font-size:30px;
+    font-family: Charm, serif;
+    line-height: 20px; 
+    color:#f1e9f5;
+}
+.main .main_content .btn{
+    margin:50px;
+    margin-left: 40%;
+    text-align: center;
+
+}
+.main .main_content .btn a{
+    margin: 50px;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color:black;
+    color:#D4AF37;
+    font-family:Avro, serif;
+    text-align: center;
+    border:2px solid black;
+    border-radius: 10px;
+}
+.main .main_content .btn a:hover{
+    background-color: orangered;
+    border:none;
+    border-bottom: 4px solid black;
+    transition: 0.5s;
+}
+.product{
+    padding-bottom: 25px;
+}
+.product h2{
+    font-family: Charm,serif;
+    color:ivory;
+    font-size: 40px;
+    -webkit-text-stroke: 1px #D4AF37;
+	-webkit-text-fill-color: black; 
+    text-align: center;
+    padding: 25px;
+    box-shadow:0px 3px 65px 0px rgba(164, 38, 214, 0.533) ;
+}
+.product .pro_con{
+    display: flex;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.product .pro_con .item{
+    width: 33.33%;
+    margin: 10px;
+    height: auto;
+   
+}
+.product .pro_con .item .item_img{
+    width:100%;
+    height:250px;
+    overflow:hidden;
+}
+.product .pro_con .item .item_img img{
+    width:100%;
+    height:250px;
+    
+}
+.product .pro_con .item .item_content{
+    text-align: center;
+}
+.product .pro_con .item .item_content h3{
+    padding: 10px;
+    font-size: 30px;
+    font-family: Charm, serif;
+    color:ivory; 
+    box-shadow:10px 3px 65px 10px rgba(164, 38, 214, 0.533) ;
+    
+}
+.product .pro_con .item .item_content p{
+    padding: 10px;
+    font-size: 25px;
+    font-family: Avro, serif;
+    color:ivory;
+    box-shadow:10px 3px 65px 10px black ;
+    border-top: 2px solid #682b48;
+}
+.product .pro_con .item .item_content a{
+    margin: 50px;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color:black;
+    color:#D4AF37;
+    font-family: Avro, serif;
+    text-align: center;
+    border:2px solid black;
+    border-radius: 10px;  
+}
+.product .pro_con .item .item_content a:hover{
+    background-color: orangered;
+    border:none;
+    border-bottom: 4px solid black;
+    transition: 0.5s;
+
+}
+.product .product_btn{
+    text-align: center;
+    margin-top: 50px;
+}
+.product .product_btn a{
+    margin: 50px;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color:black;
+    color:#D4AF37;
+    font-family: Avro, serif;
+    text-align: center;
+    border:2px solid black;
+    border-radius: 10px;  
+
+}
+.product .product_btn a:hover{
+    background-color: orangered;
+    border:none;
+    border-bottom: 4px solid black;
+    transition: 0.5s;
+
+}
+.keypoint{
+    padding:50px;
+}
+.keypoint h2{
+    color:#682b48;
+    font-size: 50px;
+    text-align: center;
+    padding: 10px;
+    box-shadow:0px 3px 65px 0px rgba(164, 38, 214, 0.533) ;
+}
+.keypoint .key_con{
+    display: flex;
+}
+.keypoint .key_con .key_content{
+    width:40%;
+    padding: 20px;
+    float: left;
+}
+.keypoint .key_con .key_content li{
+    margin: 10px;
+    padding: 10px;
+    border-left: 2px solid rgba(164, 38, 214, 0.533);
+    color:ivory;
+    text-align: left;
+    font-family:  Avro, serif;
+    font-size: 30px;
+    box-shadow:0px 3px 65px 0px rgba(0,0,0,.15) ;
+    list-style: none;
+}
+.keypoint .key_con .key_img{
+    margin-top: 100px;
+    width: 40%;
+    float:right;
+    margin-left: 100px;
+    
+}
+.keypoint .key_con .key_img img{
+    width: 100%;
+    
+}
+.testi{
+    padding: 50px;
+}
+.testi h2{
+    color:#682b48;
+    font-size: 50px;
+    text-align: center;
+    padding: 10px;
+    text-transform: uppercase;
+    box-shadow:0px 3px 65px 0px rgba(164, 38, 214, 0.533) ;
+}
+.testi .testi_con{
+    margin-right: 10%;
+    margin-left: 10%;
+    text-align: center;
+}
+.testi .testi_con .carousel-inner{
+    background-color: aliceblue;
+    box-shadow: none;
+}
+.testi .testi_con .item{
+    width: 100%;
+    padding: 20px;
+    background-color: aliceblue;
+    box-shadow: none;
+}
+
+.testi .testi_con .item .item_img{
+    width:100%;
+    height:250px;
+    text-align: center;
+    overflow:hidden;
+}
+.testi .testi_con .item .item_img img{
+    width:200px;
+    height:200px;
+    border-radius: 50%;
+    margin-top: 50px;
+
+}
+.testi .testi_con .item .item_content{
+    text-align: center;
+}
+.testi .testi_con .item  .item_content h3{
+    padding: 10px;
+    font-size: 25px;
+    font-family:  Charm, serif;
+    color:black;
+}
+.testi .testi_con .item  .item_content p{
+    padding: 10px;
+    font-size: 15px;
+    font-family: Avro, serif;
+    color:black;
+}
+.team{
+    padding: 50px;
+}
+.team h2{
+    color:#682b48;
+    font-size: 35px;
+    text-align: center;
+    padding: 10px;
+    text-transform: uppercase; 
+    box-shadow:0px 3px 65px 0px rgba(164, 38, 214, 0.533) ;  
+}
+.team .team_con{
+    display:flex;
+}
+.team .team_con .team_vi{
+    width:50%;
+    padding: 20px;
+}
+.team .team_con .team_vi audio{
+    width:100%;
+    border:5px solid #99A3A4;
+}
+.team .team_con .team_content{
+    margin-left:30px;
+    box-shadow:10px 3px 65px 10px black ;
+    border-left: 2px solid #682b48;
+    width:40%;
+    padding: 20px;
+}
+.team .team_con .team_content p{
+    padding: 10px;
+    font-size: 22px;
+    font-family:  Charm, serif;
+    color:ivory;  
+}
+.feed{
+    padding: 50px;
+    background-image: url('lcbg1.jpg');
+    background-size: cover;
+}
+.feed h2{
+    color:#682b48;
+    font-size: 35px;
+    text-align: center;
+    padding: 10px;
+    text-transform: uppercase;
+}
+.feed .feed_form{
+    text-align: center;
+}
+.feed .feed_form form{
+    padding: 20px;
+}
+.feed .feed_form form input{
+    width: 30%;
+    margin: 10px;
+    padding: 10px;
+    outline: none;
+    border: none;
+}
+.feed .feed_form form textarea{
+    width: 30%;
+    margin: 10px;
+    padding: 10px;
+    outline: none;
+    border: none;
+}
+.feed .feed_form form button{
+    width: 30%;
+    margin: 10px;
+    padding: 10px;
+    outline: none;
+    border: none;
+    font-family: Avro,serif;
+    background-color:black;
+    color: #D4AF37;
+    border-radius: 5px;
+}
+.feed .feed_form form button:hover{
+    background-color: orangered;
+    border:none;
+    border-bottom: 4px solid black;
+    transition: 0.5s; 
+}
+.aboutus{
+    padding: 100px;
+}
+.aboutus h2{
+    color:black;
+    font-size: 35px;
+    text-align: center;
+    padding: 10px;
+    font-family:  Charm, serif;
+    text-transform: uppercase;  
+}
+.aboutus p{
+
+    padding: 10px;
+    font-size: 14px;
+    text-align: center;
+    font-family: Charm, serif;
+    color: black;  
+    line-height: 25px;
+}
+.contact_con{
+    padding: 100px;
+}
+.contact_con h2{
+    color: black;
+    font-size: 35px;
+    text-align: center;
+    padding: 10px;
+    font-family:  Charm, serif;
+    text-transform: uppercase;
+}
+.contact_con .g_map{
+    border: 2px solid black;
+}
+.contact_con .contact_content{
+    padding: 20px;
+}
+.contact_con .contact_content p{
+    padding: 10px;
+    font-size: 14px;
+    font-family:  Charm, serif;
+    color: black;  
+    line-height: 25px;
+}
+footer{
+    background-color: #b0b6b1;
+    padding: 50px; 
+}
+footer .pages{
+    text-align: center;
+}
+footer .pages h3{
+    color: black;
+    font-size: 20px;
+    font-family: Fleur De Leah, serif;
+    padding: 5px;
+
+}
+footer .pages a{
+
+    text-align: center;
+    text-decoration: none;
+    margin:10px;
+    color: black;
+    font-size: 15px;
+    font-family: Fleur De Leah, serif;
+}
+footer .pages a:hover{
+    color:white;
+}
+footer .doc{
+    text-align: center;
+}
+footer .doc h3{
+    color: black;
+    font-size: 20px;
+    font-family: Fleur De Leah, serif;
+    padding: 5px;
+
+}
+footer .doc a{
+    text-decoration: none;
+    margin:10px;
+    color: black;
+    font-size: 15px;
+    font-family: Fleur De Leah, serif;
+}
+footer .doc a:hover{
+    color:white;
+}
+footer .social{
+    text-align: center;
+}
+footer .social h3{
+    color: black;
+    font-size: 20px;
+    font-family: Fleur De Leah, serif;
+    padding: 5px;
+
+}
+footer .social a:hover{
+     color: white;
+}
+footer .contact{
+    text-align: center;
+}
+footer .contact h3{
+    color: black;
+    font-size: 20px;
+    font-family: Fleur De Leah, serif;
+    padding: 5px;
+
+}
+footer .contact a{
+    text-decoration:none;
+    font-size: 30px;
+    color: black;
+    margin: 10px;
+}
+footer .contact a:hover{
+    color: white;
+}
+.login{
+    padding: 50px;
+   
+}
+.login h2{
+    color: black;
+    font-size: 35px;
+    text-align: center;
+    padding: 10px;
+    text-transform: uppercase;
+}
+.login .login_form{
+    text-align: center;
+}
+.login .login_form form{
+    padding: 20px;
+}
+.login .login_form form input{
+    width: 30%;
+    margin: 10px;
+    padding: 10px;
+    outline: none;
+    border: none;
+}
+.login .login_form form button{
+    width: 30%;
+    margin: 10px;
+    padding: 10px;
+    outline: none;
+    border: none;
+    font-family: Avro,serif;
+    background-color: black;
+    color: #D4AF37;
+    border-radius: 5px;
+}
+.login .login_form form button:hover{
+    background-color: orangered;
+    border:none;
+    border-bottom: 4px solid black;
+    transition: 0.5s; 
+} 
+
+@media screen and (max-width=480px) {
+    .nav{
+        padding: 0px 0px; 
+        box-shadow:0px 3px 15px 0px rgba(0,0,0,0.15);
+    
+    }
+    .logo img{
+        padding:5px;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+    
+    }
+    .nav_side{
+        float:right;
+        margin: 10px;
+        width:40%;
+    
+        
+    }
+    .nav_side a{
+        
+        margin-top:0px;
+        margin-right:0px;
+        padding-top:0px;
+        font-size:15px;
+    }
+    .main .main_content{
+        padding-top: 0;
+        margin-left: 0;
+        margin-right: 0;
+    
+    }
+    .main .main_content h2{
+        
+        font-size: 20px;
+       
+        line-height: 10px;
+    }
+    .main .main_content span{
+        font-size:10px;
+        text-align: center;
+        line-height: 2px; 
+        
+    }
+    .main .main_content .btn{
+        margin:20px;
+     
+        text-align: center;
+    
+    }
+    .main .main_content .btn a{
+        margin: 20px;
+        text-decoration: none;
+        padding: 0px 10px;
+        background-color:black;
+        color:turquoise;
+        
+        text-align: center;
+        border:2px solid black;
+        border-radius: 5px;
+    }
+    .main .main_content .btn a:hover{
+        background-color: orangered;
+        border:none;
+        border-bottom: 4px solid black;
+        transition: 0.5s;
+    }
+    .product{
+        padding-bottom: 15px;
+    }
+    .product h2{
+        color: black;
+        font-size: 25px;
+        text-align: center;
+        padding: 15px;
+    }
+    .product .pro_con{
+        display:grid ;
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+    .product .pro_con .item{
+        width: 100%;
+        margin: 0px;
+        height: auto;
+    }
+    .product .pro_con .item .item_img{
+        width:100%;
+        height:150px;
+        overflow:hidden;
+    }
+    .product .pro_con .item .item_img img{
+        width:100%;
+        height:150px;
+        
+    }
+    .product .pro_con .item .item_content{
+        text-align: center;
+    }
+    .product .pro_con .item .item_content h3{
+        padding: 10px;
+        font-size: 25px;
+       
+        color: black;
+    }
+    .product .pro_con .item .item_content p{
+        padding: 10px;
+        font-size: 15px;
+        
+        color: black;
+    }
+    .product .pro_con .item .item_content a{
+        margin: 50px;
+        text-decoration: none;
+        padding: 10px 20px;
+        background-color:black;
+        color:turquoise;
+        
+        text-align: center;
+        border:2px solid black;
+        border-radius: 10px;  
+    }
+    .product .pro_con .item .item_content a:hover{
+        background-color: orangered;
+        border:none;
+        border-bottom: 4px solid black;
+        transition: 0.5s;
+    
+    }
+    .product .product_btn{
+        text-align: center;
+        margin-top: 50px;
+    }
+    .product .product_btn a{
+        margin: 50px;
+        text-decoration: none;
+        padding: 10px 20px;
+        background-color:black;
+        color:turquoise;
+        
+        text-align: center;
+        border:2px solid black;
+        border-radius: 10px;  
+    
+    }
+    .product .product_btn a:hover{
+        background-color: orangered;
+        border:none;
+        border-bottom: 4px solid black;
+        transition: 0.5s;
+    
+    }
+    .keypoint{
+        padding:50px;
+    }
+    .keypoint h2{
+        color: black;
+        font-size: 35px;
+        text-align: center;
+        padding: 10px;
+    
+    }
+    .keypoint .key_con{
+        display: grid;
+    }
+    .keypoint .key_con .key_content{
+        width:40%;
+        padding: 20px;
+        float: left;
+    }
+    .keypoint .key_con .key_content li{
+        margin: 10px;
+        padding: 10px;
+        border-left: 2px solid orange;
+        color:black;
+        text-align: left;
+        
+        box-shadow:0px 3px 15px 0px rgba(0,0,0,.15) ;
+        list-style: none;
+    }
+    .keypoint .key_con .key_img{
+        width: 40%;
+        float:left;
+        margin-left: 10px;
+        
+    }
+    .keypoint .key_con .key_img img{
+        width: 100%;
+    }
+    .testi{
+        padding: 25px;
+    }
+    .testi h2{
+        color: black;
+        font-size: 15px;
+        text-align: center;
+        padding: 2px;
+        text-transform: uppercase;
+    }
+    .testi .testi_con{
+        margin-right: 5%;
+        margin-left: 5%;
+        text-align: center;
+    }
+    .testi .testi_con .carousel-inner{
+        background-color: aliceblue;
+        box-shadow: none;
+    }
+    .testi .testi_con .item{
+        width: 100%;
+        padding: 10px;
+        background-color: aliceblue;
+        box-shadow: none;
+    }
+    
+    .testi .testi_con .item .item_img{
+        width:100%;
+        height:150px;
+        text-align: center;
+        overflow:hidden;
+    }
+    .testi .testi_con .item .item_img img{
+        width:100px;
+        height:100px;
+        border-radius: 50%;
+        margin-top: 20px;
+    
+    }
+    .testi .testi_con .item .item_content{
+        text-align: center;
+    }
+    .testi .testi_con .item  .item_content h3{
+        padding: 5px;
+        font-size: 15px;
+        color: black;
+    }
+    .testi .testi_con .item  .item_content p{
+        padding: 5px;
+        font-size: 10px;
+        
+        color: black;
+    }
+    .team{
+        padding: 20px;
+    }
+    .team h2{
+        color: black;
+        font-size: 15px;
+        text-align: center;
+        padding: 5px;
+        text-transform: uppercase;   
+    }
+    .team .team_con{
+        display:grid;
+    }
+    .team .team_con .team_vi{
+        width:50%;
+        padding: 10px;
+    }
+    .team .team_con .team_vi audio{
+        width:100%;
+        border:5px solid #99A3A4;
+    }
+    .team .team_con .team_content{
+        margin-left:15px;
+        width:40%;
+        padding: 10px;
+    }
+    .team .team_con .team_content p{
+        padding: 5px;
+        font-size: 10px;
+        
+        color: black;  
+    }
+    .feed{
+        padding: 20px;
+        background-image: url('lcbg1.jpg');
+        background-size: cover;
+    }
+    .feed h2{
+        color: black;
+        font-size: 15px;
+        text-align: center;
+        padding: 5px;
+        text-transform: uppercase;
+    }
+    .feed .feed_form{
+        text-align: center;
+    }
+    .feed .feed_form form{
+        padding: 10px;
+    }
+    .feed .feed_form form input{
+        width: 30%;
+        margin: 10px;
+        padding: 10px;
+        outline: none;
+        border: none;
+    }
+    .feed .feed_form form textarea{
+        width: 30%;
+        margin: 10px;
+        padding: 10px;
+        outline: none;
+        border: none;
+    }
+    .feed .feed_form form button{
+        width: 30%;
+        margin: 10px;
+        padding: 10px;
+        outline: none;
+        border: none;
+        background-color: black;
+        color: turquoise;
+        border-radius: 5px;
+    }
+    .feed .feed_form form button:hover{
+        background-color: orangered;
+        border:none;
+        border-bottom: 4px solid black;
+        transition: 0.5s; 
+    }
+    .aboutus{
+        padding: 50px;
+    }
+    .aboutus h2{
+        color: black;
+        font-size: 25px;
+        text-align: center;
+        padding: 5px;
+        font-family: Fleur De Leah, serif;
+        text-transform: uppercase;  
+    }
+    .aboutus p{
+    
+        padding: 10px;
+        font-size: 14px;
+        text-align: center;
+        font-family: Fleur De Leah, serif;
+        color: black;  
+        line-height: 25px;
+    }
+    .contact_con{
+        padding: 50px;
+    }
+    .contact_con h2{
+        color: black;
+        font-size: 15px;
+        text-align: center;
+        padding: 5px;
+        font-family: Fleur De Leah, serif;
+        text-transform: uppercase;
+    }
+    .contact_con .g_map{
+        border: 2px solid black;
+    }
+    .contact_con .contact_content{
+        padding: 10px;
+    }
+    .contact_con .contact_content p{
+        padding: 5px;
+        font-size: 7px;
+        font-family: Fleur De Leah, serif;
+        color: black;  
+        line-height: 15px;
+    }
+    footer{
+        background-color: #b0b6b1;
+        padding: 50px; 
+    }
+    footer .pages{
+        text-align: center;
+    }
+    footer .pages h3{
+        color: black;
+        font-size: 20px;
+        font-family: Fleur De Leah, serif;
+        padding: 5px;
+    
+    }
+    footer .pages a{
+    
+        text-align: center;
+        text-decoration: none;
+        margin:5px;
+        color: black;
+        font-size: 10px;
+        font-family: Fleur De Leah, serif;
+    }
+    footer .pages a:hover{
+        color:white;
+    }
+    footer .doc{
+        text-align: center;
+    }
+    footer .doc h3{
+        color: black;
+        font-size: 10px;
+        font-family: Fleur De Leah, serif;
+        padding: 2px;
+    
+    }
+    footer .doc a{
+        text-decoration: none;
+        margin:5px;
+        color: black;
+        font-size: 10px;
+        font-family: Fleur De Leah, serif;
+    }
+    footer .doc a:hover{
+        color:white;
+    }
+    footer .social{
+        text-align: center;
+    }
+    footer .social h3{
+        color: black;
+        font-size: 10px;
+        font-family: Fleur De Leah, serif;
+        padding: 2px;
+    
+    }
+    footer .social a:hover{
+         color: white;
+    }
+    footer .contact{
+        text-align: center;
+    }
+    footer .contact h3{
+        color: black;
+        font-size: 10px;
+        font-family: Fleur De Leah, serif;
+        padding: 2px;
+    
+    }
+    footer .contact a{
+        text-decoration:none;
+        font-size: 15px;
+        color: black;
+        margin: 5px;
+    }
+    footer .contact a:hover{
+        color: white;
+    }
+    
+    
+
+}
